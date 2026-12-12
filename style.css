@@ -1,0 +1,81 @@
+
+
+
+.baumans {
+  font-family: "Baumans", system-ui;
+  font-weight: 400;
+font-size: 100px;
+  font-style: normal;
+    justify-content: center;
+}
+
+.special-gothic {
+  font-family: "Special Gothic", sans-serif;
+  font-style: normal;
+  
+}
+.baumanscap {
+  font-family: "Baumans", system-ui;
+  font-weight: 400;
+font-size: 15px;
+  font-style: normal;
+    justify-content: center;
+    color:white;
+}
+
+.intro {
+    width: 100%;
+   
+   
+    background-color:  ;
+    
+    padding: 5px;
+   max-width:50%;
+   
+    
+    text-align: center;
+    margin-top: auto;
+    margin-left:auto;
+    margin-right: auto;
+    margin-bottom: auto;
+     
+    
+}
+
+.container {
+    width: 100%;
+   background-color:#354664;
+    
+   
+    
+    padding: 10px;
+   
+    box-sizing:border-box;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    
+    align-items: flex-start;
+    
+    justify-content: center;
+    justify-content: space-around;
+   
+    
+    text-align: center;
+    margin-top: auto;
+    margin-left:auto;
+    margin-right: auto;
+    margin-bottom: auto;
+     
+    
+}
+
+
+    
+.gallery{
+    max-width:50%;
+    display: flex;
+    justify-content: flex-start;
+    
+}
